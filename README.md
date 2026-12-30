@@ -105,7 +105,7 @@ building-dimensionality-reduction/
 - [Project report](project-report.pdf) - technical explanation, evidence and interpretation.
 - [Project infographic](project-infographic.png) - visual overview of the series.
 - Version-specific reports and infographics are linked individually in the version guide.
-- Reports and figures interpret the original saved outputs. Cell references use one-based notebook positions, including Markdown cells. The local export is the exact archived version; the Kaggle series link may show a newer revision.
+- Reports and figures interpret the original saved outputs. Cell references use one-based notebook positions, including Markdown cells. The version guide links to the archived notebooks. The Kaggle link opens the author’s profile.
 
 ## Limitations
 
@@ -116,6 +116,10 @@ building-dimensionality-reduction/
 ## Project status
 
 The six documented techniques complete the current educational collection. The supplied Kaggle notebook exports are preserved byte-for-byte; code, metadata and outputs have not been edited or rerun.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
 
 ## Author
 
